@@ -1,6 +1,6 @@
 # Debug Stick de survie
 
-> Fonctionnalité documentée dans les ajouts **Unreleased** du projet. Utiliser un JAR qui contient ces changements.
+> Disponible depuis **Chomagerie 1.6.0**. Le mod côté serveur suffit pour les interactions du Debug Stick.
 
 Le mod utilise exclusivement l'objet vanilla **`minecraft:debug_stick`**. Les interactions reprennent le code de [JustS-js/debugStickSurvival](https://github.com/JustS-js/debugStickSurvival), adapté à Minecraft 26.3 et au verrouillage persistant.
 

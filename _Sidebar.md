@@ -10,6 +10,7 @@
 - [Tags de joueur](Tags-de-joueur)
 - [Debug Stick](Debug-Stick)
 - [Verrouillage au miel](Verrouillage-des-blocs)
+- [Overlay des verrous](Overlay-des-verrous)
 - [Recettes](Recettes)
 - [Commandes et raccourcis](Commandes-et-raccourcis)
 

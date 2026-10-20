@@ -2,7 +2,7 @@
 
 Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il regroupe le réapprovisionnement depuis les shulkers, les tags de joueur, les recettes et les outils de construction.
 
-> Cette documentation décrit le code actuel du projet, y compris les nouveautés **Unreleased**. Une ancienne archive publiée sous le numéro 1.5.4 ne contient pas nécessairement le Debug Stick de survie et les verrous au miel. Vérifier le changelog du JAR déployé.
+> Documentation de **Chomagerie 1.6.0** pour **Minecraft 26.3**. Cette version apporte le Debug Stick de survie, les verrous persistants et leur overlay de couleur personnalisable. Mettre à jour le serveur et les clients Chomagerie ensemble ; les versions doivent correspondre.
 
 ## Par où commencer ?
 
@@ -14,6 +14,7 @@ Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il
 | Ajouter un tag coloré devant ton nom | [Tags de joueur](Tags-de-joueur) |
 | Choisir `east`, `west` ou une autre propriété | [Debug Stick](Debug-Stick) |
 | Figer l'état d'un bloc avec du miel | [Verrouillage des blocs](Verrouillage-des-blocs) |
+| Voir les blocs verrouillés à travers les murs | [Overlay des verrous](Overlay-des-verrous) |
 | Trouver une recette | [Recettes](Recettes) |
 | Régler le serveur | [Configuration serveur](Configuration-serveur) |
 | Résoudre un problème | [Dépannage](Depannage) |
@@ -26,6 +27,7 @@ Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il
 | Tags de joueur configurables dans le menu | Oui | Oui pour les régler ; affichage vanilla pour les autres joueurs |
 | Recettes, loot et protection des cultures | Oui | Aucun mod supplémentaire nécessaire pour en profiter |
 | Debug Stick de survie et verrouillage au miel | Oui | Aucun mod supplémentaire nécessaire |
+| Overlay personnalisable des blocs verrouillés | Oui | Oui |
 | Menu MaLiLib et raccourci de configuration | Fonctionnalités serveur nécessaires pour leurs effets synchronisés | Oui |
 
 ## Référence du projet

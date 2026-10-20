@@ -4,6 +4,7 @@
 
 | Élément | Version du projet |
 | --- | --- |
+| Chomagerie | 1.6.0 |
 | Minecraft | 26.3 |
 | Java ciblé | 25 |
 | Fabric Loader | 0.19.5 |
@@ -25,7 +26,7 @@ Ne pas placer le JAR `-sources.jar` dans `mods/` et ne pas conserver deux versio
 
 ## Client Fabric
 
-Pour le réapprovisionnement automatique, les réglages de tags et le menu : installer **la même version de Chomagerie que le serveur**, Fabric API et MaLiLib. ModMenu est optionnel et donne un autre accès à la configuration.
+Pour le réapprovisionnement automatique, les réglages de tags, l’[overlay des verrous](Overlay-des-verrous) et le menu : installer **la même version de Chomagerie que le serveur**, Fabric API et MaLiLib. ModMenu est optionnel et donne un autre accès à la configuration.
 
 Ouvrir le menu avec **K** par défaut. Le raccourci peut être changé dans les contrôles Minecraft.
 

@@ -7,6 +7,7 @@ Les préférences du joueur sont enregistrées dans **`config/chomagerie.json`**
 - **All** : toutes les options affichées dans le menu.
 - **ShulkerRefill** : activation, messages, son et filtre de noms.
 - **Team Tag** : activation, texte, mode de couleur et couleurs du dégradé.
+- **Verrous** : activation de l’[overlay](Overlay-des-verrous), choix de la couleur de surbrillance et portée de 8 à 128 blocs (32 par défaut). Nécessite le mod sur le client et le serveur.
 
 Les options du menu sauvegardent les préférences et transmettent les paramètres concernés au serveur. Modifier un fichier à la main pendant que le jeu fonctionne peut être écrasé par une sauvegarde du menu ; préférer le menu ou fermer le jeu.
 
@@ -23,6 +24,11 @@ Cet exemple contient les sections utiles aux fonctionnalités principales ; les 
     "filterByName": false,
     "shulkerNameFilter": "restock same",
     "shulkerNameFilters": ["restock same"]
+  },
+  "lockOverlay": {
+    "enabled": false,
+    "distance": 32,
+    "color": "#FF3030"
   },
   "teamTag": {
     "enabled": false,

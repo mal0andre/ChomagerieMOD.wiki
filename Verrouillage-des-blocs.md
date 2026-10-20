@@ -1,6 +1,6 @@
 # Verrouillage intégral des blocs
 
-> Fonctionnalité documentée dans les ajouts **Unreleased**. Aucun mod supplémentaire n'est nécessaire sur le client joueur lorsque le serveur l'active.
+> Disponible depuis **Chomagerie 1.6.0**. Aucun mod supplémentaire n'est nécessaire sur le client joueur pour verrouiller et déverrouiller lorsque le serveur l'active. L’overlay nécessite Chomagerie des deux côtés.
 
 Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Tous les types de blocs ciblables sont acceptés, y compris la pierre sans propriété. L'air n'est pas une cible d'objet.
 
@@ -45,3 +45,7 @@ Les verrous sont sauvegardés par dimension avec le monde et ne dépendent pas d
 Un éditeur qui remplace directement les sections de chunk, en contournant `LevelChunk.setBlockState`, ou une modification hors ligne du monde, n'est pas surveillé. La compatibilité universelle avec tous les mods de zones n'est pas garantie ; les protections tierces doivent contrôler les interactions et pas seulement la casse.
 
 Voir [Configuration serveur](Configuration-serveur), [Sauvegardes](Sauvegardes-et-migrations) et [Dépannage](Depannage).
+
+## Repérer les blocs verrouillés
+
+Avec Chomagerie installé sur le client et le serveur, l’[overlay des verrous](Overlay-des-verrous) permet de voir les blocs verrouillés dans la couleur choisie (rouge par défaut), même à travers les murs. Activation et distance se règlent dans le menu **K → Verrous**.
