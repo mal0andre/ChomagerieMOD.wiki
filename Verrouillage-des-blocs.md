@@ -1,0 +1,47 @@
+# Verrouillage intégral des blocs
+
+> Fonctionnalité documentée dans les ajouts **Unreleased**. Aucun mod supplémentaire n'est nécessaire sur le client joueur lorsque le serveur l'active.
+
+Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Tous les types de blocs ciblables sont acceptés, y compris la pierre sans propriété. L'air n'est pas une cible d'objet.
+
+## Les trois outils
+
+| Outil et geste | Action |
+| --- | --- |
+| Rayon de miel, clic droit | Enregistrer et verrouiller l'état courant |
+| Debug Stick, clics gauche/droit | Choisir puis modifier une propriété ; garder le verrou |
+| Hache, clic droit | Retirer le verrou et reprendre le comportement normal |
+
+Un nouveau verrou coûte un rayon en Survie si la consommation est activée. Le Créatif ne consomme pas le rayon. Un bloc déjà verrouillé ne consomme rien de plus.
+
+## À quoi sert exactement la hache ?
+
+La hache sert à **annuler le verrouillage**, comme un retrait de cire. Le clic de déverrouillage ne fait pas aussi l'action normale de la hache : il n'écorce pas le bloc et ne retire pas une autre cire en même temps. Une hache perd un point de durabilité en Survie, aucun en Créatif.
+
+Après déverrouillage, les voisins sont recalculés et les ticks du bloc reprennent. Une vitre retrouve ses connexions normales. Du sable sans support recommence à tomber. Une torche rendue artificiellement sans support peut tomber en objet : le déverrouillage rétablit les règles physiques vanilla.
+
+## Exemple : conserver une connexion de vitre
+
+1. Poser une vitre isolée.
+2. La verrouiller avec un rayon de miel.
+3. Ajouter une vitre à l'est : la première conserve `east=false` ; la seconde peut se connecter normalement.
+4. Sur la première, sélectionner `east` avec des clics gauches du Debug Stick.
+5. Cliquer à droite pour obtenir `east=true`.
+6. Retirer la vitre voisine : `east=true` reste la référence du verrou.
+7. Faire un clic droit avec une hache : la première vitre retrouve son comportement normal.
+
+## Ce qui est figé
+
+Les réactions de voisinage et les ticks de bloc planifiés/aléatoires sont suspendus à la position verrouillée. Les autres écritures changeant les propriétés du même type de bloc sont refusées. Le Debug Stick possède un chemin d'écriture explicite qui actualise la référence avant la modification, et restaure l'ancienne référence en cas d'échec.
+
+Le verrou ne gèle **pas** les inventaires ou les données des entités de bloc : un coffre garde son contenu et un four peut continuer son traitement interne. Il ne rend pas le bloc indestructible. Casse, explosion, remplacement et piston peuvent retirer le bloc et suppriment alors son enregistrement ; le verrou ne suit pas le bloc déplacé par un piston.
+
+Le miel, la hache et le Debug Stick sont traités avant l'ouverture d'un coffre ou l'activation d'une porte. Les permissions de construction et les callbacks de protection restent contrôlés.
+
+## Persistance et limites
+
+Les verrous sont sauvegardés par dimension avec le monde et ne dépendent pas de la présence d'un joueur. Les commandes qui tentent de modifier une propriété du même type de bloc sont également bloquées : déverrouiller avant de faire cette opération.
+
+Un éditeur qui remplace directement les sections de chunk, en contournant `LevelChunk.setBlockState`, ou une modification hors ligne du monde, n'est pas surveillé. La compatibilité universelle avec tous les mods de zones n'est pas garantie ; les protections tierces doivent contrôler les interactions et pas seulement la casse.
+
+Voir [Configuration serveur](Configuration-serveur), [Sauvegardes](Sauvegardes-et-migrations) et [Dépannage](Depannage).

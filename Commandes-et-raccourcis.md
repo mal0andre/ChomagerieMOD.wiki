@@ -1,0 +1,37 @@
+# Commandes et raccourcis
+
+## Interface client
+
+| Action | Accès |
+| --- | --- |
+| Ouvrir les réglages | **K** par défaut |
+| Modifier la touche | Contrôles Minecraft, catégorie Chomagerie |
+| Ouvrir depuis les mods | Écran de configuration ModMenu, si installé |
+| Changer de catégorie | All, ShulkerRefill, Team Tag |
+
+## Commandes client enregistrées
+
+```text
+/chomagerie shulkerrefill toggle
+/chomagerie shulkerrefill enable
+/chomagerie shulkerrefill disable
+/chomagerie shulkerrefill status
+```
+
+Elles modifient les préférences du client Chomagerie et les synchronisent au serveur. Elles ne sont pas des commandes de console serveur.
+
+## Commandes administrateur
+
+Les règles de piétinement utilisent `/gamerule` ; voir [Protection des cultures](Protection-des-cultures). Les équipes vanilla restent administrables avec les commandes Minecraft habituelles, en tenant compte des équipes internes `chom_` créées pour les tags.
+
+Aucune commande `/chomteam`, `/teamtag`, `/lock`, `/unlock` ou de rechargement de `block-tools.json` n'est enregistrée dans le code documenté. Le verrouillage se fait avec les objets et la configuration des outils est relue au démarrage.
+
+## Gestes de construction
+
+| Objet | Clic gauche | Clic droit |
+| --- | --- | --- |
+| Debug Stick | Choisir une propriété | Changer la valeur choisie |
+| Rayon de miel | Action normale Minecraft | Verrouiller tout l'état du bloc |
+| Hache | Action normale Minecraft | Sur un bloc verrouillé : retirer le verrou |
+
+Maj inverse le parcours du Debug Stick. Voir [Debug Stick](Debug-Stick) et [Verrouillage](Verrouillage-des-blocs).

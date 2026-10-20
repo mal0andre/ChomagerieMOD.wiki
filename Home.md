@@ -1,1 +1,38 @@
-Welcome to the ChomagerieMOD wiki!
+# Chomagerie 🧀
+
+Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il regroupe le réapprovisionnement depuis les shulkers, les tags de joueur, les recettes et les outils de construction.
+
+> Cette documentation décrit le code actuel du projet, y compris les nouveautés **Unreleased**. Une ancienne archive publiée sous le numéro 1.5.4 ne contient pas nécessairement le Debug Stick de survie et les verrous au miel. Vérifier le changelog du JAR déployé.
+
+## Par où commencer ?
+
+| Tu veux… | Page |
+| --- | --- |
+| Installer le mod ou vérifier les versions | [Installation](Installation) |
+| Prendre en main les fonctionnalités | [Premiers pas](Premiers-pas) |
+| Réapprovisionner tes objets depuis une shulker | [ShulkerRefill](ShulkerRefill) |
+| Ajouter un tag coloré devant ton nom | [Tags de joueur](Tags-de-joueur) |
+| Choisir `east`, `west` ou une autre propriété | [Debug Stick](Debug-Stick) |
+| Figer l'état d'un bloc avec du miel | [Verrouillage des blocs](Verrouillage-des-blocs) |
+| Trouver une recette | [Recettes](Recettes) |
+| Régler le serveur | [Configuration serveur](Configuration-serveur) |
+| Résoudre un problème | [Dépannage](Depannage) |
+
+## Client ou serveur ?
+
+| Fonctionnalité | Chomagerie sur le serveur | Chomagerie sur le client joueur |
+| --- | --- | --- |
+| ShulkerRefill et ses préférences synchronisées | Oui | Oui |
+| Tags de joueur configurables dans le menu | Oui | Oui pour les régler ; affichage vanilla pour les autres joueurs |
+| Recettes, loot et protection des cultures | Oui | Aucun mod supplémentaire nécessaire pour en profiter |
+| Debug Stick de survie et verrouillage au miel | Oui | Aucun mod supplémentaire nécessaire |
+| Menu MaLiLib et raccourci de configuration | Fonctionnalités serveur nécessaires pour leurs effets synchronisés | Oui |
+
+## Référence du projet
+
+Minecraft **26.3** · Fabric Loader **0.19.5** · Fabric API **0.163.0+26.3** · cible Java **25**.
+
+- [Dépôt et code source](https://github.com/mal0andre/ChomagerieMOD)
+- [Versions publiées](https://github.com/mal0andre/ChomagerieMOD/releases)
+- [Signaler un problème](https://github.com/mal0andre/ChomagerieMOD/issues)
+- [Historique](Historique) · [Crédits et licence](Credits-et-licence)
