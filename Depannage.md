@@ -40,7 +40,7 @@ Mettre à jour le client et le serveur avec la même version. Les clients vanill
 
 ## Configuration des outils invalide
 
-Consulter le message de `/chomagerie reload` et `logs/latest.log`, puis corriger la syntaxe JSON, le type de valeur ou le champ indiqué. Dans la version en développement, relancer `/chomagerie reload` suffit. Un rechargement refusé conserve les derniers réglages actifs et le fichier à corriger. Au démarrage, un fichier invalide désactive les outils par sécurité.
+Consulter le message de `/chomagerie reload` et `logs/latest.log`, puis corriger la syntaxe JSON, le type de valeur ou le champ indiqué. Depuis Chomagerie 1.6.1, relancer `/chomagerie reload` suffit. Un rechargement refusé conserve les derniers réglages actifs et le fichier à corriger. Au démarrage, un fichier invalide désactive les outils par sécurité.
 
 ## Ouvrir une issue utile
 

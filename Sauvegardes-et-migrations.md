@@ -27,7 +27,7 @@ Un remplacement direct du même type avec d'autres propriétés est refusé tant
 
 - L'ancien nom unique `shulkerNameFilter` est repris lors de la normalisation du filtre à plusieurs noms.
 - Les couleurs de dégradé à deux extrémités sont normalisées vers une liste.
-- L'ancienne option `blockStateLocking.allowedBlocks` est ignorée. Dans la version en développement, seuls les blocs ayant une propriété avec plusieurs valeurs acceptent de nouveaux verrous. Les anciens verrous sur des blocs sans propriété restent lisibles et retirables à la hache.
+- L'ancienne option `blockStateLocking.allowedBlocks` est ignorée. Depuis Chomagerie 1.6.1, seuls les blocs ayant une propriété avec plusieurs valeurs acceptent de nouveaux verrous. Les anciens verrous sur des blocs sans propriété restent lisibles et retirables à la hache.
 - Pour enlever d'anciennes restrictions du Debug Stick, régler `whitelistMode=false` et vider les listes et objets de règles dans sa section. Les anciens fichiers d'un autre serveur ne sont pas automatiquement remplacés.
 
 ## Désactivation et retrait du mod

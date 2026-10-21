@@ -1,8 +1,8 @@
 # Historique
 
-Les ajouts **Unreleased** concernent la version en développement, après la publication 1.6.0.
+La version actuelle est **Chomagerie 1.6.1**, publiée le **21 octobre 2026**.
 
-### [Unreleased]
+### [1.6.1] - 2026-10-21
 
 #### Added
 - Illustrate all 291 wiki recipes with Minecraft-rendered inventory icons, native crafting grids and exact output counts; add real gameplay screenshots for lock tools, overlays, colors and the compact padlock.

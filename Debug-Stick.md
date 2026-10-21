@@ -43,7 +43,7 @@ Le miel verrouille l’état ; le Debug Stick le modifie ; la hache retire le ve
 
 Les restrictions de spawn, la portée, la bordure du monde et le droit de construire sont contrôlés côté serveur. Les règles du mod sont permissives par défaut. Pour une politique personnalisée, voir [Configuration serveur](Configuration-serveur).
 
-## Indicateur de verrou (Unreleased)
+## Indicateur de verrou (1.6.1)
 
 Un petit cadenas à droite du viseur signale un bloc verrouillé, sans ajouter de texte. Les propriétés et valeurs du Debug Stick restent affichées par Minecraft au-dessus de la barre d’inventaire. Le cadenas fonctionne aussi quand l’overlay de la zone est désactivé ; son réglage est dans **K → Verrous → Indicateur de verrou**. Voir [Overlay des verrous](Overlay-des-verrous).
 

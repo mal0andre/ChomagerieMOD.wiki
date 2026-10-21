@@ -24,7 +24,7 @@ Elles modifient les préférences du client Chomagerie et les synchronisent au s
 
 Les règles de piétinement utilisent `/gamerule` ; voir [Protection des cultures](Protection-des-cultures). Les équipes vanilla restent administrables avec les commandes Minecraft habituelles, en tenant compte des équipes internes `chom_` créées pour les tags.
 
-Dans la version en développement, **`/chomagerie reload`** recharge `config/chomagerie/block-tools.json`, pour les opérateurs de niveau 2 minimum et la console serveur. Les erreurs conservent les réglages actifs. Si l’activation de la recette du Debug Stick change, le rechargement des données Minecraft est automatique. Voir [Configuration serveur](Configuration-serveur).
+Depuis Chomagerie 1.6.1, **`/chomagerie reload`** recharge `config/chomagerie/block-tools.json`, pour les opérateurs de niveau 2 minimum et la console serveur. Les erreurs conservent les réglages actifs. Si l’activation de la recette du Debug Stick change, le rechargement des données Minecraft est automatique. Voir [Configuration serveur](Configuration-serveur).
 
 Aucune commande `/chomteam`, `/teamtag`, `/lock` ou `/unlock` n’est enregistrée. Le verrouillage se fait avec les objets.
 
@@ -38,6 +38,6 @@ Aucune commande `/chomteam`, `/teamtag`, `/lock` ou `/unlock` n’est enregistr�
 
 Maj inverse le parcours du Debug Stick. Voir [Debug Stick](Debug-Stick) et [Verrouillage](Verrouillage-des-blocs).
 
-## Raccourci de l’overlay (Unreleased)
+## Raccourci de l’overlay (1.6.1)
 
 **H** active ou désactive l’overlay des verrous sans ouvrir le menu, avec sauvegarde du choix. La touche est réassignable dans les contrôles Minecraft, catégorie **Chomagerie**. L’action nécessite un serveur équipé de cette fonctionnalité et ne se déclenche pas lorsque tu écris dans un menu.

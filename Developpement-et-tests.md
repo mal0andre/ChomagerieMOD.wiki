@@ -14,7 +14,7 @@ Depuis la racine du dépôt avec un JDK approprié :
 bash ./gradlew build
 ```
 
-Le JAR de production est `build/libs/chomagerie-1.6.0.jar`, selon la version actuelle de `gradle.properties`. Le JAR `-sources.jar` contient les sources et ne sert pas à installer le mod.
+Le JAR de production est `build/libs/chomagerie-1.6.1.jar`, selon la version actuelle de `gradle.properties`. Le JAR `-sources.jar` contient les sources et ne sert pas à installer le mod.
 
 Pour lancer seulement les GameTests :
 
@@ -86,7 +86,7 @@ Ce test facultatif ouvre un monde plat temporaire dans `build/run/clientGameTest
 
 Le test client a également réussi le 20 octobre 2026 en rendu OpenGL hors écran (`SDL_VIDEODRIVER=offscreen SDL_AUDIODRIVER=dummy`). La capture `locks-through-wall` montre le bloc rouge derrière le mur de pierre ; les captures hors portée, déverrouillée et désactivée ne contiennent plus cette surbrillance.
 
-## Développement après 1.6.0 (Unreleased)
+## Nouveautés de Chomagerie 1.6.1
 
 - `BlockToolHud` dessine un petit cadenas de 7 × 9 pixels GUI à droite du viseur, sans police ni texture externe, et utilise un petit canal distinct pour le verrou du seul bloc visé. Les propriétés du Debug Stick restent dans les messages vanilla.
 - `TargetLockSync` vérifie la dimension, la portée et les chunks déjà chargés ; il ne transmet aucun statut aux clients sans canal compatible et ne charge pas de chunks pour une demande.
@@ -98,7 +98,7 @@ Les nouveaux tests `overlayRevisionAndProgressiveDelivery` et `targetedLockAndSe
 
 Validation du **21 octobre 2026** : `bash ./gradlew build runClientGameTest --offline` a réussi avec **20 tests serveur requis** (19 Chomagerie et le test Fabric) et **deux tests graphiques client** en OpenGL hors écran. Les captures vérifient le petit cadenas à côté du viseur avec l’overlay de zone désactivé et l’absence de texte supplémentaire. Le raccourci réassigné, le déverrouillage, F1, les menus, la troisième personne et l’option du cadenas sont vérifiés.
 
-## Rechargement serveur (Unreleased)
+## Rechargement serveur (1.6.1)
 
 `ChomagerieReloadCommand` enregistre `/chomagerie reload` côté serveur. `BlockToolsConfig.read` valide un candidat complet sans modifier l’instance active ni le fichier. Le remplacement a lieu sur le thread serveur après validation. Un changement de `craftingEnabled` passe par le rechargement des ressources vanilla pour conserver la synchronisation des recettes. Le test serveur de rechargement attend la fin des tests qui modifient temporairement la politique globale. La sous-commande client `reload` relaie une commande vanilla au serveur pour éviter que Fabric ne l’intercepte à cause de la racine client `/chomagerie`. Les permissions restent contrôlées côté serveur. Le test client du HUD vérifie aussi la présence de la sous-commande serveur et son exécution depuis un client équipé des commandes ShulkerRefill.
 

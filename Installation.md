@@ -4,7 +4,7 @@
 
 | Élément | Version du projet |
 | --- | --- |
-| Chomagerie | 1.6.0 |
+| Chomagerie | 1.6.1 |
 | Minecraft | 26.3 |
 | Java ciblé | 25 |
 | Fabric Loader | 0.19.5 |

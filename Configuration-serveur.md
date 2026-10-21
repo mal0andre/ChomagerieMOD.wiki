@@ -8,7 +8,7 @@
 | `config/chomagerie/block-tools.json` | Politique du Debug Stick et du verrouillage au miel |
 | Données du monde | Verrous persistants, scoreboard et règles de jeu |
 
-Les outils de blocs génèrent leur configuration au premier démarrage. Dans la version en développement, utiliser **`/chomagerie reload`** après modification de `block-tools.json` (opérateur de niveau 2 minimum, ou console serveur). Ne pas confondre ces réglages avec `config/chomagerie.json`, qui est le fichier client.
+Les outils de blocs génèrent leur configuration au premier démarrage. Depuis Chomagerie 1.6.1, utiliser **`/chomagerie reload`** après modification de `block-tools.json` (opérateur de niveau 2 minimum, ou console serveur). Ne pas confondre ces réglages avec `config/chomagerie.json`, qui est le fichier client.
 
 ## Configuration complète par défaut des outils
 
@@ -36,7 +36,7 @@ Les outils de blocs génèrent leur configuration au premier démarrage. Dans la
 }
 ```
 
-**Aucun bloc, tag, propriété ou valeur n'est interdit par défaut au Debug Stick**, y compris `waterlogged`. Dans la version en développement, un nouveau verrou au miel exige au moins une propriété de bloc avec plusieurs valeurs ; les blocs sans propriété restent exclus, sans consommation de rayon pour verrouiller. L'ancienne option `blockStateLocking.allowedBlocks` est ignorée si elle subsiste dans un ancien fichier.
+**Aucun bloc, tag, propriété ou valeur n'est interdit par défaut au Debug Stick**, y compris `waterlogged`. Depuis Chomagerie 1.6.1, un nouveau verrou au miel exige au moins une propriété de bloc avec plusieurs valeurs ; les blocs sans propriété restent exclus, sans consommation de rayon pour verrouiller. L'ancienne option `blockStateLocking.allowedBlocks` est ignorée si elle subsiste dans un ancien fichier.
 
 ## Options des outils
 
@@ -86,7 +86,7 @@ Au démarrage, un fichier d'outils invalide désactive les outils et leur recett
 
 Les protections vanilla et les callbacks Fabric restent applicables. Voir [Verrouillage des blocs](Verrouillage-des-blocs), [Protection des cultures](Protection-des-cultures) et [Sauvegardes et migrations](Sauvegardes-et-migrations).
 
-## Recharger sans redémarrer (Unreleased)
+## Recharger sans redémarrer (1.6.1)
 
 1. Modifier `config/chomagerie/block-tools.json` sur le serveur, puis enregistrer le fichier.
 2. Exécuter `/chomagerie reload` en jeu avec les permissions opérateur de niveau 2, ou `chomagerie reload` dans la console.

@@ -55,9 +55,9 @@ L’overlay ne modifie aucun état de bloc ni aucune autorisation. Pour verrouil
 - Déverrouiller à la hache ou casser le bloc : la surbrillance disparaît.
 - Réduire la portée, changer de dimension, se reconnecter et désactiver l’option : aucun ancien verrou ne doit rester affiché.
 
-## Améliorations en préparation (Unreleased)
+## Améliorations de Chomagerie 1.6.1
 
-Ces options sont dans le code après la version 1.6.0 ; elles nécessitent un JAR qui inclut ces changements.
+Ces options sont disponibles depuis **Chomagerie 1.6.1**. Installer cette version sur le client et le serveur.
 
 - **H** active ou désactive l’overlay et sauvegarde ce choix. La touche se change dans **Options → Contrôles → Chomagerie**. Le raccourci n’agit pas pendant la saisie dans un menu et indique si le serveur ne fournit pas l’overlay.
 - **Indicateur de verrou** affiche un **petit cadenas à droite du viseur** pour le bloc verrouillé visé, même lorsque l’overlay de la zone est désactivé. Il interroge seulement ce bloc à portée d’interaction ; il ne récupère pas tous les verrous proches.

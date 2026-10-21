@@ -2,7 +2,7 @@
 
 > Disponible depuis **Chomagerie 1.6.0**. Aucun mod supplémentaire n'est nécessaire sur le client joueur pour verrouiller et déverrouiller lorsque le serveur l'active. L’overlay nécessite Chomagerie des deux côtés.
 
-Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Dans la version en développement (**Unreleased**), seuls les blocs possédant au moins une propriété avec plusieurs valeurs peuvent recevoir un nouveau verrou. Le sable, la pierre, la terre et les blocs de verre sans propriété ne sont donc plus verrouillables et ne consomment aucun rayon pour cette action. Le cirage vanilla du cuivre reste disponible.
+Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Depuis **Chomagerie 1.6.1**, seuls les blocs possédant au moins une propriété avec plusieurs valeurs peuvent recevoir un nouveau verrou. Le sable, la pierre, la terre et les blocs de verre sans propriété ne sont donc plus verrouillables et ne consomment aucun rayon pour cette action. Le cirage vanilla du cuivre reste disponible.
 
 ## Les trois outils
 
@@ -29,7 +29,7 @@ Les anciens verrous sur des blocs sans propriété restent enregistrés et peuve
 3. Le Debug Stick change la propriété `east` : la forme change, tandis que le verrou reste présent.
 4. La hache retire le verrou. La surbrillance et le cadenas disparaissent, et les connexions sont recalculées selon les règles vanilla.
 
-Ces captures viennent d’un monde de test Minecraft, avec de véritables interactions des outils. L’overlay est activé pour rendre le verrou visible ; il n’est pas nécessaire pour verrouiller. Les captures montrent le code en développement, dont le petit cadenas **Unreleased**.
+Ces captures viennent d’un monde de test Minecraft, avec de véritables interactions des outils. L’overlay est activé pour rendre le verrou visible ; il n’est pas nécessaire pour verrouiller. Les captures montrent les fonctionnalités de **Chomagerie 1.6.1**, dont le petit cadenas près du viseur.
 
 ## Exemple : conserver une connexion de vitre
 

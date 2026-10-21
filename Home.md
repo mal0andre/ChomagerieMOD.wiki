@@ -2,7 +2,7 @@
 
 Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il regroupe le réapprovisionnement depuis les shulkers, les tags de joueur, les recettes et les outils de construction.
 
-> Documentation de **Chomagerie 1.6.0** pour **Minecraft 26.3**. Cette version apporte le Debug Stick de survie, les verrous persistants et leur overlay de couleur personnalisable. Mettre à jour le serveur et les clients Chomagerie ensemble ; les versions doivent correspondre.
+> Documentation de **Chomagerie 1.6.1** pour **Minecraft 26.3**. Cette version améliore les contrôles et les performances des verrous, ajoute `/chomagerie reload` et illustre toutes les recettes du wiki. Mettre à jour le serveur et les clients Chomagerie ensemble ; les versions doivent correspondre.
 
 ![Les trois outils de construction : miel, Debug Stick et hache](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
 
