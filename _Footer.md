@@ -1,3 +1,3 @@
-[Accueil](Home) · [Dépannage](Depannage) · [Code source](https://github.com/mal0andre/ChomagerieMOD) · [Issues](https://github.com/mal0andre/ChomagerieMOD/issues)
+[Home](Home) · [Recipes](Recipes) · [Troubleshooting](Troubleshooting) · [Report a problem](https://github.com/mal0andre/ChomagerieMOD/issues)
 
-Documentation de Chomagerie **1.6.1** pour Minecraft **26.3**.
+Player guide for Chomagerie **1.6.1** · Minecraft **26.3**.

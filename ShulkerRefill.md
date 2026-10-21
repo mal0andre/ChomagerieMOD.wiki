@@ -1,37 +1,35 @@
 # ShulkerRefill
 
-ShulkerRefill remplace une pile entièrement consommée par des objets correspondants trouvés dans les shulkers du joueur. Le serveur et le client Chomagerie sont nécessaires à cette fonctionnalité.
+When you use the last item in a stack, Chomagerie can refill the empty slot from a shulker box. Install Chomagerie on both your client and the server.
 
-## Fonctionnement
+## Enable it
 
-La recherche suit cet ordre :
+Press **K → ShulkerRefill**, enable refilling, and put spare items in a shulker box in your inventory.
 
-1. Vérifier si un objet identique existe déjà hors des shulkers dans l'inventaire du joueur ; dans ce cas, aucun transfert depuis une shulker n'est effectué.
-2. Rechercher une shulker admissible dans l'inventaire.
-3. À défaut, rechercher dans les shulkers de l'Ender Chest.
-4. Transférer une pile compatible dans le slot qui vient de se vider.
+The refill looks for supplies in this order:
 
-Les composants des objets doivent correspondre : deux fusées de durées de vol différentes, par exemple, ne sont pas interchangeables. Le système suit les slots de l'inventaire principal et la seconde main ; il ne s'agit pas d'un remplissage permanent de toutes les piles partielles.
+1. If you already have a matching item outside a shulker in your inventory, no shulker transfer happens.
+2. Otherwise, it checks eligible shulker boxes in your inventory.
+3. If needed, it checks shulker boxes in your Ender Chest.
+4. A matching stack moves into the slot you just emptied.
 
-## Réglages
+Items must match their components too. For example, fireworks with different flight durations are not interchangeable. Refilling follows main-inventory and offhand slots; it does not continuously top up partly used stacks.
 
-| Option | Défaut | Effet |
-| --- | --- | --- |
-| `enabled` | `true` | Activer le réapprovisionnement |
-| `showRefillMessages` | `true` | Afficher les messages de transfert |
-| `playSounds` | `true` | Jouer le son de notification côté client |
-| `filterByName` | `false` | Limiter les shulkers utilisées selon leur nom |
-| `shulkerNameFilters` | `["restock same"]` | Noms acceptés lorsque le filtre est actif |
+## Choose which shulkers can be used
 
-Le filtre compare les noms complets, y compris les espaces et la casse. Il accepte plusieurs noms exacts, pas des expressions régulières ni une recherche partielle.
+Enable the name filter and add each allowed shulker name to the list. Names must match **exactly**, including capital letters and spaces.
 
-Exemple : renommer deux shulkers `Blocs` et `Fusées`, activer le filtre, puis ajouter ces deux noms dans la liste.
+For example, rename two shulkers `Blocks` and `Rockets`, then add both names to the filter. With the filter off, you do not need to rename your shulkers.
 
-## Seaux et objets remplacés
+## Notifications
 
-Le suivi reconnaît aussi les seaux remplis devenant vides. Si un transfert remplace un objet résiduel, celui-ci est replacé dans l'inventaire ; si l'inventaire est plein, le reste peut être lâché devant le joueur.
+The settings let you turn refill messages and sounds on or off independently. Refilling, messages and sounds are enabled by default; the name filter is off.
 
-## Commandes
+## Buckets
+
+Refilling also recognises a filled bucket becoming empty. A leftover item is returned to your inventory where possible. If there is no room, it may drop in front of you.
+
+## Commands
 
 ```text
 /chomagerie shulkerrefill toggle
@@ -40,4 +38,4 @@ Le suivi reconnaît aussi les seaux remplis devenant vides. Si un transfert remp
 /chomagerie shulkerrefill status
 ```
 
-Ces commandes sont enregistrées sur le client Chomagerie. Voir [Configuration client](Configuration-client) et [Dépannage](Depannage).
+Run these from your game client. See [Troubleshooting](Troubleshooting) if a stack does not refill.

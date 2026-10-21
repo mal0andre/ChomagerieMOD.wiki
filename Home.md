@@ -1,44 +1,34 @@
 # Chomagerie 🧀
 
-Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il regroupe le réapprovisionnement depuis les shulkers, les tags de joueur, les recettes et les outils de construction.
+Build with more freedom, keep your supplies topped up, and make your player name your own.
 
-> Documentation de **Chomagerie 1.6.1** pour **Minecraft 26.3**. Cette version améliore les contrôles et les performances des verrous, ajoute `/chomagerie reload` et illustre toutes les recettes du wiki. Mettre à jour le serveur et les clients Chomagerie ensemble ; les versions doivent correspondre.
+This player guide covers **Chomagerie 1.6.1 for Minecraft 26.3**.
 
-![Les trois outils de construction : miel, Debug Stick et hache](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
+![Honeycomb, Debug Stick and axe in a Minecraft inventory](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
 
-Les [recettes illustrées](Recettes) présentent les icônes d’inventaire et les grilles de craft. Les guides du [verrouillage](Verrouillage-des-blocs) et de l’[overlay](Overlay-des-verrous) montrent des exemples capturés en jeu.
+## Start playing
 
-## Par où commencer ?
-
-| Tu veux… | Page |
+| I want to… | Guide |
 | --- | --- |
-| Installer le mod ou vérifier les versions | [Installation](Installation) |
-| Prendre en main les fonctionnalités | [Premiers pas](Premiers-pas) |
-| Réapprovisionner tes objets depuis une shulker | [ShulkerRefill](ShulkerRefill) |
-| Ajouter un tag coloré devant ton nom | [Tags de joueur](Tags-de-joueur) |
-| Choisir `east`, `west` ou une autre propriété | [Debug Stick](Debug-Stick) |
-| Figer l'état d'un bloc avec du miel | [Verrouillage des blocs](Verrouillage-des-blocs) |
-| Voir les blocs verrouillés à travers les murs | [Overlay des verrous](Overlay-des-verrous) |
-| Trouver une recette | [Recettes](Recettes) |
-| Régler le serveur | [Configuration serveur](Configuration-serveur) |
-| Résoudre un problème | [Dépannage](Depannage) |
+| Install the mod and join the server | [Installation](Installation) |
+| Try the main features | [Getting Started](Getting-Started) |
+| Refill empty stacks from shulker boxes | [ShulkerRefill](ShulkerRefill) |
+| Add a coloured prefix to my name | [Player Tags](Player-Tags) |
+| Change a block's shape or facing | [Survival Debug Stick](Debug-Stick) |
+| Keep a fence, pane or stair in a chosen state | [Block Locking](Block-Locking) |
+| Find locked blocks, even through walls | [Lock Overlay](Lock-Overlay) |
+| Look up ingredients and crafting layouts | [Recipes](Recipes) |
+| Change my settings or shortcuts | [Client Settings](Client-Settings) · [Controls](Controls) |
+| Solve a problem | [Troubleshooting](Troubleshooting) |
 
-## Client ou serveur ?
+## Do I need the client mod?
 
-| Fonctionnalité | Chomagerie sur le serveur | Chomagerie sur le client joueur |
-| --- | --- | --- |
-| ShulkerRefill et ses préférences synchronisées | Oui | Oui |
-| Tags de joueur configurables dans le menu | Oui | Oui pour les régler ; affichage vanilla pour les autres joueurs |
-| Recettes, loot et protection des cultures | Oui | Aucun mod supplémentaire nécessaire pour en profiter |
-| Debug Stick de survie et verrouillage au miel | Oui | Aucun mod supplémentaire nécessaire |
-| Overlay personnalisable des blocs verrouillés | Oui | Oui |
-| Menu MaLiLib et raccourci de configuration | Fonctionnalités serveur nécessaires pour leurs effets synchronisés | Oui |
+On a Chomagerie server, you can use the recipes, Survival Debug Stick, honeycomb locks and crop protection with a vanilla client.
 
-## Référence du projet
+Install Chomagerie on your client for **ShulkerRefill, player tag settings, the lock overlay and the settings menu**. Your client and the server must use the same Chomagerie version.
 
-Minecraft **26.3** · Fabric Loader **0.19.5** · Fabric API **0.163.0+26.3** · cible Java **25**.
+Server rules may change which features and recipes are available. Ask the server staff if a feature is disabled.
 
-- [Dépôt et code source](https://github.com/mal0andre/ChomagerieMOD)
-- [Versions publiées](https://github.com/mal0andre/ChomagerieMOD/releases)
-- [Signaler un problème](https://github.com/mal0andre/ChomagerieMOD/issues)
-- [Historique](Historique) · [Crédits et licence](Credits-et-licence)
+Explore [Crop Protection](Crop-Protection) and [Other Gameplay Changes](Gameplay-Changes), or read the [Credits](Credits).
+
+[Downloads](https://github.com/mal0andre/ChomagerieMOD/releases) · [Report a problem](https://github.com/mal0andre/ChomagerieMOD/issues)

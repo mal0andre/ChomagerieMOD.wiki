@@ -1,52 +1,38 @@
-# Debug Stick de survie
+# Survival Debug Stick
 
-> Disponible depuis **Chomagerie 1.6.0**. Le mod côté serveur suffit pour les interactions du Debug Stick.
+Change a block's shape, connections or facing without replacing it. Available since **1.6.0** on servers that enable it; the client mod is optional.
 
-Le mod utilise exclusivement l'objet vanilla **`minecraft:debug_stick`**. Les interactions reprennent le code de [JustS-js/debugStickSurvival](https://github.com/JustS-js/debugStickSurvival), adapté à Minecraft 26.3 et au verrouillage persistant.
+## Crafting
 
-## Fabrication d'origine
+![Debug Stick crafting recipe](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/recipes/chomagerie/utility/debug_stick.png)
 
-![Craft du Debug Stick : or, netherite, redstone et bâtons](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/recipes/chomagerie/utility/debug_stick.png)
+Use a crafting table with **2 Gold Ingots, 1 Netherite Ingot, 2 Redstone Dust and 2 Sticks**, arranged as shown. You get **1 Debug Stick**.
 
-Résultat : **1 Debug Stick**. Coût total : deux lingots d'or, un lingot de netherite, deux poudres de redstone et deux bâtons.
+## Pick a property, then change its value
 
-Les lignes JSON exactes sont `" GN"`, `"RSG"`, `"SR "`, avec `G` = or, `N` = netherite, `R` = redstone et `S` = bâton. La recette bâton + chorus fruit n'est pas utilisée.
-
-## Choisir une propriété, puis sa valeur
-
-| Geste | Résultat |
+| Action | Result |
 | --- | --- |
-| Clic gauche | Propriété suivante |
-| Maj + clic gauche | Propriété précédente |
-| Clic droit | Valeur suivante de la propriété sélectionnée |
-| Maj + clic droit | Valeur précédente |
+| Left-click | Select the next property |
+| Sneak + left-click | Select the previous property |
+| Right-click | Change the selected property to its next value |
+| Sneak + right-click | Change it to its previous value |
 
-Exemple sur une vitre : cliquer à gauche jusqu'à ce que le message affiche **`east`**, puis cliquer à droite pour passer de `false` à `true`. Refaire des clics gauches pour choisir **`west`**. Le clic droit reste sur la même propriété : il ne sert pas à changer de propriété.
+Read the property name and value in Minecraft's message above the hotbar. Allow a brief pause between left-clicks.
 
-Le message vanilla affiche le nom et la valeur. Le choix est mémorisé dans le composant `minecraft:debug_stick_state` de l'objet, par type de bloc. Un bloc sans propriété, comme la pierre, ne possède aucune valeur à parcourir.
+For a glass pane, left-click until you select **`east`**, then right-click to switch between `false` and `true`. Left-click again to choose **`west`** or another property. Right-click changes the value of the property you have selected.
 
-## Comportement JustS
+A plain stone block has no properties to change. Try a glass pane, stair or fence instead. The stick remembers your selected property for each block type.
 
-Les clics gauches utilisent `canDestroyBlock` et un délai de **cinq ticks** dans `minecraft:custom_data.LastModified`, comme le code source repris. Une tentative trop rapprochée ne repousse pas ce délai. Le choix des propriétés utilise la collection du `StateDefinition` et les fonctions de parcours vanilla.
+## Keep your changes with a lock
 
-Le bloc ne doit pas être détruit par le Debug Stick. Le Créatif opérateur utilise le chemin vanilla ; le Créatif non opérateur utilise l'extension JustS. Spectateur et Aventure ne peuvent pas modifier les états avec ces outils.
+First right-click the block with honeycomb. You can then edit it with the Debug Stick while keeping the lock, unless the server has disabled that option. Your latest edit becomes its saved state.
 
-## Avec un verrou au miel
+![A fence connection changed while the fence remains locked](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/fence-debug-stick.png)
 
-Le Debug Stick reste utilisable sur un bloc verrouillé si `allowDebugStickEditing` est activé. Chaque changement devient la **nouvelle référence persistante**, sans retirer le verrou.
+The padlock beside the crosshair marks the lock. The red highlight appears only when you enable the [Lock Overlay](Lock-Overlay).
 
-![Miel pour verrouiller, Debug Stick pour modifier, hache pour déverrouiller](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
+Read [Block Locking](Block-Locking) for honeycomb and axe controls.
 
-Le miel verrouille l’état ; le Debug Stick le modifie ; la hache retire le verrou. Voir [Verrouillage des blocs](Verrouillage-des-blocs).
+## Where can I use it?
 
-## Permissions et configuration
-
-Les restrictions de spawn, la portée, la bordure du monde et le droit de construire sont contrôlés côté serveur. Les règles du mod sont permissives par défaut. Pour une politique personnalisée, voir [Configuration serveur](Configuration-serveur).
-
-## Indicateur de verrou (1.6.1)
-
-Un petit cadenas à droite du viseur signale un bloc verrouillé, sans ajouter de texte. Les propriétés et valeurs du Debug Stick restent affichées par Minecraft au-dessus de la barre d’inventaire. Le cadenas fonctionne aussi quand l’overlay de la zone est désactivé ; son réglage est dans **K → Verrous → Indicateur de verrou**. Voir [Overlay des verrous](Overlay-des-verrous).
-
-![Connexion de barrière modifiée avec le Debug Stick tout en gardant le verrou](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/fence-debug-stick.png)
-
-Sur cette capture, la barrière reste rouge et le cadenas reste visible après la modification de sa connexion.
+Your normal building permissions, spawn protection and claims still apply. Adventure and Spectator modes cannot use these tools to edit blocks. A server may restrict blocks, properties or crafting the stick; ask staff if it behaves differently from this guide.

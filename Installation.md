@@ -1,41 +1,34 @@
 # Installation
 
-## Versions de référence
+## Install the client mod
 
-| Élément | Version du projet |
+For Minecraft **26.3**, use:
+
+| Mod | Version |
 | --- | --- |
 | Chomagerie | 1.6.1 |
-| Minecraft | 26.3 |
-| Java ciblé | 25 |
 | Fabric Loader | 0.19.5 |
 | Fabric API | 0.163.0+26.3 |
 | MaLiLib | 0.30.2 |
-| ModMenu, optionnel | 21.0.0 |
+| ModMenu (optional) | 21.0.0 |
 
-Ces valeurs proviennent de `gradle.properties` et de `build.gradle`. Elles décrivent le code documenté, pas une promesse de compatibilité avec d'autres versions de Minecraft.
+1. Use a Fabric profile for Minecraft 26.3 with Java 25 or a compatible newer runtime.
+2. Close the game.
+3. Put Chomagerie, Fabric API and MaLiLib in your instance's `mods` folder. ModMenu gives you another way to open the settings.
+4. Keep only one Chomagerie JAR. Use the normal JAR, not the `-sources.jar` file.
+5. Start the game and join a server running the **same Chomagerie version**.
+6. Press **K** to open the settings. You can rebind this in Minecraft's controls.
 
-## Serveur Fabric
+[Download Chomagerie](https://github.com/mal0andre/ChomagerieMOD/releases)
 
-1. Arrêter le serveur et sauvegarder le monde ainsi que le dossier `config/`.
-2. Installer Fabric pour Minecraft 26.3 avec Java 25.
-3. Placer le JAR **Chomagerie** et **Fabric API** compatibles dans `mods/`. Le projet déclare également MaLiLib comme dépendance ; son interface concerne le client.
-4. Redémarrer et vérifier l'absence d'erreur de dépendance ou de Mixin dans `logs/latest.log`.
-5. Pour les outils de blocs, vérifier la création de `config/chomagerie/block-tools.json`.
+## Playing without the client mod
 
-Ne pas placer le JAR `-sources.jar` dans `mods/` et ne pas conserver deux versions de Chomagerie en même temps.
+You can still use the server's recipes, Debug Stick, honeycomb locks and crop protection. ShulkerRefill, personal tag settings and the lock overlay need the client mod.
 
-## Client Fabric
+## Updating
 
-Pour le réapprovisionnement automatique, les réglages de tags, l’[overlay des verrous](Overlay-des-verrous) et le menu : installer **la même version de Chomagerie que le serveur**, Fabric API et MaLiLib. ModMenu est optionnel et donne un autre accès à la configuration.
+Check the server's version before updating your client. Close Minecraft, replace the old JAR and restart. Keep your `config` folder to preserve your preferences.
 
-Ouvrir le menu avec **K** par défaut. Le raccourci peut être changé dans les contrôles Minecraft.
+On versions before 1.6.0, a custom Chomagerie key binding could reset at startup. Update to 1.6.1, then choose your shortcut again if it was already lost.
 
-## Jouer avec un client vanilla
-
-Un serveur équipé du mod fournit les recettes, les protections serveur et les outils de blocs sans installation supplémentaire côté joueur. ShulkerRefill est volontairement désactivé pour les joueurs qui n'ont pas le client Chomagerie.
-
-## Mettre à jour
-
-Remplacer le JAR serveur et les JAR clients concernés ensemble. Si un client Chomagerie et le serveur annoncent des versions différentes, le protocole de vérification peut déconnecter le joueur avec un message explicite. Un client vanilla n'utilise pas ce protocole.
-
-Voir [Sauvegardes et migrations](Sauvegardes-et-migrations) et [Dépannage](Depannage).
+Continue with [Getting Started](Getting-Started), or see [Troubleshooting](Troubleshooting).

@@ -1,31 +1,31 @@
 ## Chomagerie 🧀
 
-- [Accueil](Home)
+- [Home](Home)
 - [Installation](Installation)
-- [Premiers pas](Premiers-pas)
+- [Getting Started](Getting-Started)
 
-### Jouer
+### Playing
 
 - [ShulkerRefill](ShulkerRefill)
-- [Tags de joueur](Tags-de-joueur)
-- [Debug Stick](Debug-Stick)
-- [Verrouillage au miel](Verrouillage-des-blocs)
-- [Overlay des verrous](Overlay-des-verrous)
-- [Recettes](Recettes)
-- [Commandes et raccourcis](Commandes-et-raccourcis)
+- [Player Tags](Player-Tags)
+- [Survival Debug Stick](Debug-Stick)
+- [Block Locking](Block-Locking)
+- [Lock Overlay](Lock-Overlay)
+- [Controls & Commands](Controls)
+- [Client Settings](Client-Settings)
+- [Crop Protection](Crop-Protection)
+- [Other Gameplay Changes](Gameplay-Changes)
 
-### Administrer
+### Recipes
 
-- [Configuration client](Configuration-client)
-- [Configuration serveur](Configuration-serveur)
-- [Protection des cultures](Protection-des-cultures)
-- [Autres changements vanilla](Autres-changements-vanilla)
-- [Sauvegardes et migrations](Sauvegardes-et-migrations)
-- [Dépannage](Depannage)
+- [All Recipes](Recipes)
+- [Utility Recipes](Utility-Recipes)
+- [Copper Recipes](Copper-Recipes)
+- [Coral Recipes](Coral-Recipes)
+- [Stonecutter Recipes](Stonecutter-Recipes)
+- [Vanilla Recipe Changes](Vanilla-Recipe-Changes)
 
-### Projet
+### Help
 
-- [Développement et tests](Developpement-et-tests)
-- [Historique](Historique)
-- [Crédits et licence](Credits-et-licence)
-- [Publier le wiki](Publication-du-wiki)
+- [Troubleshooting](Troubleshooting)
+- [Credits](Credits)
