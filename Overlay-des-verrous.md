@@ -42,3 +42,18 @@ L’overlay ne modifie aucun état de bloc ni aucune autorisation. Pour verrouil
 - Modifier `east` ou `west` avec le Debug Stick : la forme affichée suit l’état courant.
 - Déverrouiller à la hache ou casser le bloc : la surbrillance disparaît.
 - Réduire la portée, changer de dimension, se reconnecter et désactiver l’option : aucun ancien verrou ne doit rester affiché.
+
+## Améliorations en préparation (Unreleased)
+
+Ces options sont dans le code après la version 1.6.0 ; elles nécessitent un JAR qui inclut ces changements.
+
+- **H** active ou désactive l’overlay et sauvegarde ce choix. La touche se change dans **Options → Contrôles → Chomagerie**. Le raccourci n’agit pas pendant la saisie dans un menu et indique si le serveur ne fournit pas l’overlay.
+- **Indicateur de verrou** affiche un **petit cadenas à droite du viseur** pour le bloc verrouillé visé, même lorsque l’overlay de la zone est désactivé. Il interroge seulement ce bloc à portée d’interaction ; il ne récupère pas tous les verrous proches.
+
+Le cadenas est activé par défaut et désactivable dans **K → Verrous → Indicateur de verrou**. Il mesure 7 × 9 pixels d’interface, avec une ombre d’un pixel, et ne recouvre pas la recharge d’attaque située sous le viseur. Il disparaît avec **F1**, dans les menus, en vue à la troisième personne et lorsque le viseur ne pointe plus un bloc verrouillé. Aucun texte supplémentaire n’est affiché : la propriété du Debug Stick reste dans les messages vanilla au-dessus de la barre d’inventaire.
+
+### Grosses constructions
+
+La géométrie des blocs statiques est réutilisée ; les formes dynamiques sont actualisées à chaque tick client et les changements d’état sont pris en compte. Le rendu écarte les formes hors du champ de la caméra, sans utiliser l’occlusion des murs : les blocs derrière un mur restent visibles.
+
+Le serveur réutilise les positions déjà calculées lorsque le joueur et les chunks proches n’ont pas changé. Les modifications loin du joueur ne recalculent pas son affichage. Les transferts sont limités à **4 096 changements de position par joueur toutes les 5 ticks**, avec les suppressions en priorité. Une zone très dense s’affiche donc progressivement ; aucun verrou n’est supprimé de la liste pour respecter cette limite. Réduire la portée reste utile pour les constructions très denses.

@@ -36,7 +36,7 @@ Les outils de blocs génèrent leur configuration au premier démarrage. **Redé
 }
 ```
 
-**Aucun bloc, tag, propriété ou valeur n'est interdit par défaut au Debug Stick**, y compris `waterlogged`. Tous les types de blocs ciblables peuvent être verrouillés au miel. L'ancienne option `blockStateLocking.allowedBlocks` est ignorée si elle subsiste dans un ancien fichier.
+**Aucun bloc, tag, propriété ou valeur n'est interdit par défaut au Debug Stick**, y compris `waterlogged`. Dans la version en développement, un nouveau verrou au miel exige au moins une propriété de bloc avec plusieurs valeurs ; les blocs sans propriété restent exclus, sans consommation de rayon pour verrouiller. L'ancienne option `blockStateLocking.allowedBlocks` est ignorée si elle subsiste dans un ancien fichier.
 
 ## Options des outils
 

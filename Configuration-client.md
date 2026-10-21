@@ -28,7 +28,8 @@ Cet exemple contient les sections utiles aux fonctionnalités principales ; les 
   "lockOverlay": {
     "enabled": false,
     "distance": 32,
-    "color": "#FF3030"
+    "color": "#FF3030",
+    "showTargetLock": true
   },
   "teamTag": {
     "enabled": false,
@@ -47,3 +48,5 @@ La section `notifications` existe dans le fichier ; les messages et sons de Shul
 ## Ce que le client ne contrôle pas
 
 Les autorisations du Debug Stick, les verrous au miel, leur consommation et les règles de piétinement sont des paramètres serveur. Voir [Configuration serveur](Configuration-serveur).
+
+L’option `showTargetLock` est ajoutée dans **Unreleased**, après 1.6.0. Elle affiche un petit cadenas à droite du viseur pour le bloc verrouillé visé, même si l’overlay est coupé. L’ancien réglage de propriété du Debug Stick n’est plus utilisé ; les messages vanilla restent au-dessus de la barre d’inventaire. Le raccourci **H**, configurable dans les contrôles Minecraft, active l’overlay et conserve son état dans `lockOverlay.enabled`.

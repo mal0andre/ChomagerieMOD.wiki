@@ -55,7 +55,7 @@ Le stockage n'utilise ni scan de tous les verrous à chaque tick ni écriture di
 | --- | --- |
 | `paneLockDebugAndUnlock` | Miel, consommation unique, voisin non verrouillé, Debug Stick, référence mise à jour, hache, usure et retour au comportement normal |
 | `allConnectionFamiliesAndAdjacentLocks` | Vitres et couleurs, fer, barrières et murets vanilla ; deux verrous adjacents |
-| `replacementCleanupAndPropertylessBlock` | Verrouillage de la pierre sans propriétés, remplacement direct, destruction, nouvelle pose sans héritage |
+| `replacementCleanupAndPropertylessBlock` | Refus sans consommation sur pierre, sable, terre et verre ; retrait des anciens verrous, cirage vanilla du cuivre, remplacement et destruction |
 | `spectatorAdventureCreativeAndAttackDebounce` | Survie, Spectateur, Aventure, Créatif non opérateur, gratuité en Créatif et attaques répétées |
 | `restrictionsAndUntrustedSelection` | Configuration par défaut permissive (bûches et `waterlogged` inclus), interdictions explicites par tag et propriété, listes de valeurs en blacklist |
 | `fabricProtectionVetoAndEditingSwitch` | Veto Fabric enregistré après Chomagerie et désactivation de l'édition des blocs verrouillés |
@@ -63,9 +63,9 @@ Le stockage n'utilise ni scan de tous les verrous à chaque tick ni écriture di
 | `reverseCyclingAndNoAllowedValues` | Maj inverse les propriétés/valeurs, propriétés sans valeurs autorisées refusées sans boucle |
 | `justSSelectionCyclesEveryPaneProperty` | START/ABORT de minage à cinq ticks d'intervalle, sélection de `east`, `west`, `north`, `south`, `waterlogged`, édition ciblée et Maj en sens inverse |
 | `justSSelectionCyclesEveryLockedPaneProperty` | Même parcours sur une vitre verrouillée ; chaque édition devient la référence persistante et les clics refusés ne décalent pas le minuteur |
-| `everyRegisteredBlockAndEveryPropertyCanLock` | Tous les types non-air du registre, toutes leurs propriétés et restauration d'un état complet |
+| `everyRegisteredBlockAndEveryPropertyCanLock` | Éligibilité de tous les types non-air du registre ; toutes les propriétés et restauration complète des blocs modifiables |
 | `interactiveBlocksAndFullStateGuard` | Miel/hache/Debug Stick sur coffres, portes, leviers, fours, escaliers et cultures ; écritures ordinaires refusées |
-| `gravityAndScheduledTicksResumeAfterUnlock` | Sable verrouillé suspendu puis gravité réactivée au déverrouillage |
+| `gravityAndScheduledTicksResumeAfterUnlock` | Enclume verrouillée suspendue puis gravité réactivée au déverrouillage |
 | `fullSnapshotSurvivesNeighborsAndFailedManualWrite` | `waterlogged` et connexions figés ensemble, édition manuelle et restauration de la référence après écriture impossible |
 | `overlayRangeIndexAndCleanup` | Portée sphérique, coordonnées négatives, chunks indisponibles, suppression et recréation des entrées |
 | `overlayPayloadBoundsAndRoundTrip` | Sérialisation de 4096 positions, dimensions, reset, limites de portée et rejet des tailles invalides |
@@ -84,3 +84,15 @@ bash ./gradlew runClientGameTest
 Ce test facultatif ouvre un monde plat temporaire dans `build/run/clientGameTest`, compare les pixels rouges de captures avec un bloc verrouillé derrière un mur, puis vérifie la portée, le changement immédiat vers le bleu, le déverrouillage et la désactivation. Il ouvre aussi le menu avec **K**, sélectionne l’onglet de l’overlay et vérifie la sauvegarde des contrôles, y compris la couleur et son rechargement. Les captures sont enregistrées par le framework dans le dossier de test. Cette tâche nécessite un environnement graphique compatible ; elle ne fait pas partie de `build`.
 
 Le test client a également réussi le 20 octobre 2026 en rendu OpenGL hors écran (`SDL_VIDEODRIVER=offscreen SDL_AUDIODRIVER=dummy`). La capture `locks-through-wall` montre le bloc rouge derrière le mur de pierre ; les captures hors portée, déverrouillée et désactivée ne contiennent plus cette surbrillance.
+
+## Développement après 1.6.0 (Unreleased)
+
+- `BlockToolHud` dessine un petit cadenas de 7 × 9 pixels GUI à droite du viseur, sans police ni texture externe, et utilise un petit canal distinct pour le verrou du seul bloc visé. Les propriétés du Debug Stick restent dans les messages vanilla.
+- `TargetLockSync` vérifie la dimension, la portée et les chunks déjà chargés ; il ne transmet aucun statut aux clients sans canal compatible et ne charge pas de chunks pour une demande.
+- `BlockStateLocks` conserve des révisions par chunk en mémoire. `LockOverlaySync` ne recalcule la sélection qu’après changement de position, de configuration, de chargement de chunks ou de révision locale.
+- `LockOverlayDelta` étale le transfert complet sur plusieurs passages bornés, en gardant la trace des positions réellement envoyées ; un déplacement annule les anciennes additions en attente.
+- Le cache client conserve les formes statiques, actualise les formes dynamiques par tick et utilise le frustum géométrique de la caméra, sans cacher les verrous derrière les murs.
+
+Les nouveaux tests `overlayRevisionAndProgressiveDelivery` et `targetedLockAndServerSelection` vérifient notamment 20 000 positions, les budgets réseau, le déplacement pendant un transfert, les révisions de chunks, les paquets et le refus de cibles distantes ou d’une autre dimension. `BlockToolsHudClientGameTest` vérifie les pixels du cadenas, l’absence de texte supplémentaire sous le viseur, le verrou sans overlay, F1, les menus, la vue à la troisième personne, la désactivation de l’icône et la réaffectation du raccourci.
+
+Validation du **21 octobre 2026** : `bash ./gradlew build runClientGameTest --offline` a réussi avec **20 tests serveur requis** (19 Chomagerie et le test Fabric) et **deux tests graphiques client** en OpenGL hors écran. Les captures vérifient le petit cadenas à côté du viseur avec l’overlay de zone désactivé et l’absence de texte supplémentaire. Le raccourci réassigné, le déverrouillage, F1, les menus, la troisième personne et l’option du cadenas sont vérifiés.

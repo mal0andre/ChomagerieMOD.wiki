@@ -2,7 +2,7 @@
 
 > Disponible depuis **Chomagerie 1.6.0**. Aucun mod supplémentaire n'est nécessaire sur le client joueur pour verrouiller et déverrouiller lorsque le serveur l'active. L’overlay nécessite Chomagerie des deux côtés.
 
-Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Tous les types de blocs ciblables sont acceptés, y compris la pierre sans propriété. L'air n'est pas une cible d'objet.
+Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie le Debug Stick : connexions, orientation, `open`, `powered`, `age`, `waterlogged`, etc. Dans la version en développement (**Unreleased**), seuls les blocs possédant au moins une propriété avec plusieurs valeurs peuvent recevoir un nouveau verrou. Le sable, la pierre, la terre et les blocs de verre sans propriété ne sont donc plus verrouillables et ne consomment aucun rayon pour cette action. Le cirage vanilla du cuivre reste disponible.
 
 ## Les trois outils
 
@@ -18,7 +18,9 @@ Un nouveau verrou coûte un rayon en Survie si la consommation est activée. Le 
 
 La hache sert à **annuler le verrouillage**, comme un retrait de cire. Le clic de déverrouillage ne fait pas aussi l'action normale de la hache : il n'écorce pas le bloc et ne retire pas une autre cire en même temps. Une hache perd un point de durabilité en Survie, aucun en Créatif.
 
-Après déverrouillage, les voisins sont recalculés et les ticks du bloc reprennent. Une vitre retrouve ses connexions normales. Du sable sans support recommence à tomber. Une torche rendue artificiellement sans support peut tomber en objet : le déverrouillage rétablit les règles physiques vanilla.
+Après déverrouillage, les voisins sont recalculés et les ticks du bloc reprennent. Une vitre retrouve ses connexions normales. Une enclume sans support recommence à tomber. Une torche rendue artificiellement sans support peut tomber en objet : le déverrouillage rétablit les règles physiques vanilla.
+
+Les anciens verrous sur des blocs sans propriété restent enregistrés et peuvent toujours être retirés à la hache. Aucun changement manuel de la sauvegarde n’est nécessaire.
 
 ## Exemple : conserver une connexion de vitre
 

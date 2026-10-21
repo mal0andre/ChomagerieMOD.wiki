@@ -20,7 +20,7 @@ Sur un bloc verrouillé, le premier clic droit est réservé au déverrouillage.
 
 ## Un bloc se met à tomber après la hache
 
-Le déverrouillage réactive les règles normales : sable sans support, torche sans support ou connexion devenue invalide peuvent se recalculer. Ce n'est pas une protection contre la physique ou la destruction une fois le verrou retiré.
+Le déverrouillage réactive les règles normales : enclume sans support, torche sans support ou connexion devenue invalide peuvent se recalculer. Ce n'est pas une protection contre la physique ou la destruction une fois le verrou retiré.
 
 ## Le four continue à cuire alors qu'il est verrouillé
 

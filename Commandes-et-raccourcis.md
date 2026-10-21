@@ -35,3 +35,7 @@ Aucune commande `/chomteam`, `/teamtag`, `/lock`, `/unlock` ou de rechargement d
 | Hache | Action normale Minecraft | Sur un bloc verrouillé : retirer le verrou |
 
 Maj inverse le parcours du Debug Stick. Voir [Debug Stick](Debug-Stick) et [Verrouillage](Verrouillage-des-blocs).
+
+## Raccourci de l’overlay (Unreleased)
+
+**H** active ou désactive l’overlay des verrous sans ouvrir le menu, avec sauvegarde du choix. La touche est réassignable dans les contrôles Minecraft, catégorie **Chomagerie**. L’action nécessite un serveur équipé de cette fonctionnalité et ne se déclenche pas lorsque tu écris dans un menu.
