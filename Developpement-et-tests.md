@@ -69,6 +69,7 @@ Le stockage n'utilise ni scan de tous les verrous à chaque tick ni écriture di
 | `fullSnapshotSurvivesNeighborsAndFailedManualWrite` | `waterlogged` et connexions figés ensemble, édition manuelle et restauration de la référence après écriture impossible |
 | `overlayRangeIndexAndCleanup` | Portée sphérique, coordonnées négatives, chunks indisponibles, suppression et recréation des entrées |
 | `overlayPayloadBoundsAndRoundTrip` | Sérialisation de 4096 positions, dimensions, reset, limites de portée et rejet des tailles invalides |
+| `reloadValidatesPreservesAndUpdatesRecipes` | Commande opérateur niveau 2, fichier absent, JSON invalide, erreurs de champs, configuration active préservée, application immédiate, verrous conservés et recette mise à jour puis restaurée sans redémarrage |
 | `savedDataDiskRoundTrip` | Écriture, fermeture et réouverture du stockage Minecraft sur disque, restauration de la valeur de référence |
 
 Les tests sont exécutés sur un serveur GameTest Fabric dédié avec le JDK installé **26.0.2.1**, en conservant la **cible Java 25** du projet. Le bytecode livré est de version 69 (Java 25). Les versions Minecraft/Fabric du dépôt ne sont pas modifiées.
@@ -96,3 +97,17 @@ Le test client a également réussi le 20 octobre 2026 en rendu OpenGL hors écr
 Les nouveaux tests `overlayRevisionAndProgressiveDelivery` et `targetedLockAndServerSelection` vérifient notamment 20 000 positions, les budgets réseau, le déplacement pendant un transfert, les révisions de chunks, les paquets et le refus de cibles distantes ou d’une autre dimension. `BlockToolsHudClientGameTest` vérifie les pixels du cadenas, l’absence de texte supplémentaire sous le viseur, le verrou sans overlay, F1, les menus, la vue à la troisième personne, la désactivation de l’icône et la réaffectation du raccourci.
 
 Validation du **21 octobre 2026** : `bash ./gradlew build runClientGameTest --offline` a réussi avec **20 tests serveur requis** (19 Chomagerie et le test Fabric) et **deux tests graphiques client** en OpenGL hors écran. Les captures vérifient le petit cadenas à côté du viseur avec l’overlay de zone désactivé et l’absence de texte supplémentaire. Le raccourci réassigné, le déverrouillage, F1, les menus, la troisième personne et l’option du cadenas sont vérifiés.
+
+## Rechargement serveur (Unreleased)
+
+`ChomagerieReloadCommand` enregistre `/chomagerie reload` côté serveur. `BlockToolsConfig.read` valide un candidat complet sans modifier l’instance active ni le fichier. Le remplacement a lieu sur le thread serveur après validation. Un changement de `craftingEnabled` passe par le rechargement des ressources vanilla pour conserver la synchronisation des recettes. Le test serveur de rechargement attend la fin des tests qui modifient temporairement la politique globale. La sous-commande client `reload` relaie une commande vanilla au serveur pour éviter que Fabric ne l’intercepte à cause de la racine client `/chomagerie`. Les permissions restent contrôlées côté serveur. Le test client du HUD vérifie aussi la présence de la sous-commande serveur et son exécution depuis un client équipé des commandes ShulkerRefill.
+
+Validation serveur du **21 octobre 2026** : `build --offline` a réussi avec **21 tests requis** (20 Chomagerie et le test Fabric). Le nouveau test vérifie les droits opérateur, les diagnostics et la conservation de la configuration en cas d’erreur, puis applique et restaure le réglage de craft dans le gestionnaire de recettes actif.
+
+Validation complète du rechargement : `build runClientGameTest --offline` a réussi avec **21 tests serveur et deux tests graphiques client**. La commande envoyée par le client moddé atteint le serveur et reçoit la confirmation de rechargement ; les contrôles et le rendu du cadenas et de l’overlay restent vérifiés.
+
+## Export des illustrations du wiki
+
+`WikiAssetsClientGameTest`, activé seulement par `CHOMAGERIE_WIKI_ASSETS`, rend les objets avec `GuiGraphicsExtractor.item`, y compris les variantes de lumière avec leur composant `minecraft:block_state`. Il capture ensuite les trois outils sur une barrière. Les 291 images de recettes sont composées depuis les JSON, les icônes exportées et les textures d’interface du jeu. Les comparatifs gardent les captures complètes ; le détail du cadenas est explicitement marqué comme agrandi. Voir [Publication du wiki](Publication-du-wiki) pour les commandes.
+
+Validation des illustrations : l’export graphique a réussi avec **285 icônes et variantes**, les captures réelles des outils et les tests de rendu. Les scripts produisent **291 images de recettes** et **14 images de démonstration**. `build --offline` conserve ses **21 tests serveur requis réussis** ; le validateur contrôle les 27 pages et toutes les images référencées.

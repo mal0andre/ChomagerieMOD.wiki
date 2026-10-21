@@ -10,14 +10,20 @@ Le catalogue décrit **tous les fichiers de recettes du code documenté**, y com
 | [Tailleur de pierre](Recettes-tailleur) | Dalles et escaliers, dont le peuplier |
 | [Recettes vanilla remplacées](Recettes-vanilla) | Trappes, laines et autres ajustements |
 
-## Lire les tableaux
+## Lire les recettes illustrées
 
-- Un ingrédient préfixé par `#` désigne un tag.
-- `× N` indique une quantité d'objets ; plusieurs objets identiques sans disposition imposée sont regroupés.
-- Pour une recette **avec disposition**, les lignes de grille et la légende des lettres sont conservées. Les points `·` représentent les cases vides.
-- Une recette **sans disposition** accepte ses ingrédients dans n'importe quel ordre.
-- Les composants du résultat sont indiqués lorsqu'ils changent sa propriété, notamment le niveau des blocs de lumière.
-- Les identifiants `minecraft:...` sont les noms techniques exacts des objets.
+Chaque recette montre les **vrais objets de l’inventaire Minecraft**, y compris les blocs en 3D, dans une grille de fabrication. Les ingrédients occupent les cases à gauche, la flèche mène au résultat à droite et le chiffre blanc indique la quantité produite.
+
+![Recette du Debug Stick avec les icônes Minecraft](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/recipes/chomagerie/utility/debug_stick.png)
+
+- Les **cases vides** restent vides. Les recettes avec disposition conservent leur placement exact.
+- **Sans disposition** : les ingrédients peuvent être placés dans n’importe quel ordre ; la grille montre un exemple valide.
+- **Tailleur de pierre** : le visuel simplifié présente l’ingrédient et le résultat, sans la liste de sélection de l’interface.
+- **Haut fourneau** : les emplacements d’entrée, de combustible et de sortie suivent l’interface du four. Le combustible n’est pas imposé par la recette ; la durée et l’expérience sont indiquées sous l’image.
+- Une **bûche de chêne** peut représenter le tag `#minecraft:logs` : toute bûche acceptée par ce tag fonctionne.
+- Pour les **blocs de lumière**, le nombre doré dans l’icône indique le niveau de lumière ; le nombre blanc en bas à droite indique la quantité d’objets.
+
+Les noms sont affichés en français. Le volet **Ingrédients et fichier source** conserve les identifiants techniques et le lien vers chaque JSON. Les 180 recettes de cuivre sont regroupées par famille dans des sections dépliables.
 
 Le Debug Stick conserve la [recette d'origine](Debug-Stick). Il ne se fabrique pas avec un simple bâton et un chorus fruit.
 

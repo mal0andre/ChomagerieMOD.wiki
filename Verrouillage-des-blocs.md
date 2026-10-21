@@ -6,11 +6,9 @@ Le miel fige **tout le BlockState du bloc**, la même notion d'état que modifie
 
 ## Les trois outils
 
-| Outil et geste | Action |
-| --- | --- |
-| Rayon de miel, clic droit | Enregistrer et verrouiller l'état courant |
-| Debug Stick, clics gauche/droit | Choisir puis modifier une propriété ; garder le verrou |
-| Hache, clic droit | Retirer le verrou et reprendre le comportement normal |
+![Les trois outils du verrouillage : rayon de miel, Debug Stick et hache](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
+
+Le **clic droit au miel** enregistre l’état. Les **clics du Debug Stick** choisissent puis modifient les propriétés en gardant le verrou. Le **clic droit à la hache** retire le verrou.
 
 Un nouveau verrou coûte un rayon en Survie si la consommation est activée. Le Créatif ne consomme pas le rayon. Un bloc déjà verrouillé ne consomme rien de plus.
 
@@ -21,6 +19,17 @@ La hache sert à **annuler le verrouillage**, comme un retrait de cire. Le clic 
 Après déverrouillage, les voisins sont recalculés et les ticks du bloc reprennent. Une vitre retrouve ses connexions normales. Une enclume sans support recommence à tomber. Une torche rendue artificiellement sans support peut tomber en objet : le déverrouillage rétablit les règles physiques vanilla.
 
 Les anciens verrous sur des blocs sans propriété restent enregistrés et peuvent toujours être retirés à la hache. Aucun changement manuel de la sauvegarde n’est nécessaire.
+
+## Exemple en jeu : une barrière verrouillée
+
+![Quatre captures : avant le miel, verrouillage, modification au Debug Stick et déverrouillage à la hache](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-steps.png)
+
+1. La première barrière est isolée ; le joueur tient un rayon de miel.
+2. Le clic droit la verrouille. Une voisine ajoutée à l’est ne change pas sa connexion ; l’overlay rouge et le cadenas signalent le verrou.
+3. Le Debug Stick change la propriété `east` : la forme change, tandis que le verrou reste présent.
+4. La hache retire le verrou. La surbrillance et le cadenas disparaissent, et les connexions sont recalculées selon les règles vanilla.
+
+Ces captures viennent d’un monde de test Minecraft, avec de véritables interactions des outils. L’overlay est activé pour rendre le verrou visible ; il n’est pas nécessaire pour verrouiller. Les captures montrent le code en développement, dont le petit cadenas **Unreleased**.
 
 ## Exemple : conserver une connexion de vitre
 

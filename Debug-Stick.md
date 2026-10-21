@@ -6,11 +6,7 @@ Le mod utilise exclusivement l'objet vanilla **`minecraft:debug_stick`**. Les in
 
 ## Fabrication d'origine
 
-| | | |
-| --- | --- | --- |
-| Vide | Lingot d'or | Lingot de netherite |
-| Redstone | Bâton | Lingot d'or |
-| Bâton | Redstone | Vide |
+![Craft du Debug Stick : or, netherite, redstone et bâtons](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/recipes/chomagerie/utility/debug_stick.png)
 
 Résultat : **1 Debug Stick**. Coût total : deux lingots d'or, un lingot de netherite, deux poudres de redstone et deux bâtons.
 
@@ -39,7 +35,9 @@ Le bloc ne doit pas être détruit par le Debug Stick. Le Créatif opérateur ut
 
 Le Debug Stick reste utilisable sur un bloc verrouillé si `allowDebugStickEditing` est activé. Chaque changement devient la **nouvelle référence persistante**, sans retirer le verrou.
 
-Le miel verrouille l'état ; le Debug Stick le modifie ; la hache retire le verrou. Voir [Verrouillage des blocs](Verrouillage-des-blocs).
+![Miel pour verrouiller, Debug Stick pour modifier, hache pour déverrouiller](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
+
+Le miel verrouille l’état ; le Debug Stick le modifie ; la hache retire le verrou. Voir [Verrouillage des blocs](Verrouillage-des-blocs).
 
 ## Permissions et configuration
 
@@ -48,3 +46,7 @@ Les restrictions de spawn, la portée, la bordure du monde et le droit de constr
 ## Indicateur de verrou (Unreleased)
 
 Un petit cadenas à droite du viseur signale un bloc verrouillé, sans ajouter de texte. Les propriétés et valeurs du Debug Stick restent affichées par Minecraft au-dessus de la barre d’inventaire. Le cadenas fonctionne aussi quand l’overlay de la zone est désactivé ; son réglage est dans **K → Verrous → Indicateur de verrou**. Voir [Overlay des verrous](Overlay-des-verrous).
+
+![Connexion de barrière modifiée avec le Debug Stick tout en gardant le verrou](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/fence-debug-stick.png)
+
+Sur cette capture, la barrière reste rouge et le cadenas reste visible après la modification de sa connexion.

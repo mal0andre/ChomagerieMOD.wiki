@@ -24,7 +24,9 @@ Elles modifient les préférences du client Chomagerie et les synchronisent au s
 
 Les règles de piétinement utilisent `/gamerule` ; voir [Protection des cultures](Protection-des-cultures). Les équipes vanilla restent administrables avec les commandes Minecraft habituelles, en tenant compte des équipes internes `chom_` créées pour les tags.
 
-Aucune commande `/chomteam`, `/teamtag`, `/lock`, `/unlock` ou de rechargement de `block-tools.json` n'est enregistrée dans le code documenté. Le verrouillage se fait avec les objets et la configuration des outils est relue au démarrage.
+Dans la version en développement, **`/chomagerie reload`** recharge `config/chomagerie/block-tools.json`, pour les opérateurs de niveau 2 minimum et la console serveur. Les erreurs conservent les réglages actifs. Si l’activation de la recette du Debug Stick change, le rechargement des données Minecraft est automatique. Voir [Configuration serveur](Configuration-serveur).
+
+Aucune commande `/chomteam`, `/teamtag`, `/lock` ou `/unlock` n’est enregistrée. Le verrouillage se fait avec les objets.
 
 ## Gestes de construction
 

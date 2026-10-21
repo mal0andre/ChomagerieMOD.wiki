@@ -19,3 +19,7 @@ Le mod JustS n'est pas une dépendance à installer pour utiliser Chomagerie.
 ## Écosystème
 
 Chomagerie utilise Fabric Loader, Fabric API et MaLiLib ; ModMenu est une intégration optionnelle pour l'accès aux réglages. Ces projets conservent leurs propres licences. Minecraft appartient à ses ayants droit ; cette documentation décrit un mod de la communauté.
+
+## Illustrations du wiki
+
+Les icônes d’objets et de blocs sont rendues par Minecraft 26.3 dans un monde de test local. Les textures d’interface et la police des quantités proviennent des ressources du jeu. Ces éléments appartiennent à leurs ayants droit ; les visuels illustrent les recettes et fonctionnalités de Chomagerie. Les captures de verrouillage et d’overlay proviennent des GameTests du mod ; les comparatifs ajoutent des légendes autour des captures.

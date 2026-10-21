@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "chomagerie:copper_block_from_smelting_raw_copper_block",
+    "image": "images/recipes/chomagerie/copper_block_from_smelting_raw_copper_block.png"
+  },
+  {
+    "id": "chomagerie:corals/brainblock2coral",
+    "image": "images/recipes/chomagerie/corals/brainblock2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/braincoral2block",
+    "image": "images/recipes/chomagerie/corals/braincoral2block.png"
+  },
+  {
+    "id": "chomagerie:corals/braincoral2fan",
+    "image": "images/recipes/chomagerie/corals/braincoral2fan.png"
+  },
+  {
+    "id": "chomagerie:corals/brainfan2coral",
+    "image": "images/recipes/chomagerie/corals/brainfan2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/bubbleblock2coral",
+    "image": "images/recipes/chomagerie/corals/bubbleblock2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/bubblecoral2block",
+    "image": "images/recipes/chomagerie/corals/bubblecoral2block.png"
+  },
+  {
+    "id": "chomagerie:corals/bubblecoral2fan",
+    "image": "images/recipes/chomagerie/corals/bubblecoral2fan.png"
+  },
+  {
+    "id": "chomagerie:corals/bubblefan2coral",
+    "image": "images/recipes/chomagerie/corals/bubblefan2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/fireblock2coral",
+    "image": "images/recipes/chomagerie/corals/fireblock2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/firecoral2block",
+    "image": "images/recipes/chomagerie/corals/firecoral2block.png"
+  },
+  {
+    "id": "chomagerie:corals/firecoral2fan",
+    "image": "images/recipes/chomagerie/corals/firecoral2fan.png"
+  },
+  {
+    "id": "chomagerie:corals/firefan2coral",
+    "image": "images/recipes/chomagerie/corals/firefan2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/hornblock2coral",
+    "image": "images/recipes/chomagerie/corals/hornblock2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/horncoral2block",
+    "image": "images/recipes/chomagerie/corals/horncoral2block.png"
+  },
+  {
+    "id": "chomagerie:corals/horncoral2fan",
+    "image": "images/recipes/chomagerie/corals/horncoral2fan.png"
+  },
+  {
+    "id": "chomagerie:corals/hornfan2coral",
+    "image": "images/recipes/chomagerie/corals/hornfan2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/tubeblock2coral",
+    "image": "images/recipes/chomagerie/corals/tubeblock2coral.png"
+  },
+  {
+    "id": "chomagerie:corals/tubecoral2block",
+    "image": "images/recipes/chomagerie/corals/tubecoral2block.png"
+  },
+  {
+    "id": "chomagerie:corals/tubecoral2fan",
+    "image": "images/recipes/chomagerie/corals/tubecoral2fan.png"
+  },
+  {
+    "id": "chomagerie:corals/tubefan2coral",
+    "image": "images/recipes/chomagerie/corals/tubefan2coral.png"
+  },
+  {
+    "id": "chomagerie:deepslate_coal_ore_from_deepslate",
+    "image": "images/recipes/chomagerie/deepslate_coal_ore_from_deepslate.png"
+  },
+  {
+    "id": "chomagerie:gold_block_from_smelting_raw_gold_block",
+    "image": "images/recipes/chomagerie/gold_block_from_smelting_raw_gold_block.png"
+  },
+  {
+    "id": "chomagerie:iron_block_from_smelting_raw_iron_block",
+    "image": "images/recipes/chomagerie/iron_block_from_smelting_raw_iron_block.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/acacia_slab",
+    "image": "images/recipes/chomagerie/stonecutter/acacia_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/acacia_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/acacia_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/bamboo_mosaic_slab",
+    "image": "images/recipes/chomagerie/stonecutter/bamboo_mosaic_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/bamboo_mosaic_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/bamboo_mosaic_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/bamboo_slab",
+    "image": "images/recipes/chomagerie/stonecutter/bamboo_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/bamboo_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/bamboo_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/birch_slab",
+    "image": "images/recipes/chomagerie/stonecutter/birch_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/birch_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/birch_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/carved_pumpkin",
+    "image": "images/recipes/chomagerie/stonecutter/carved_pumpkin.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/cherry_slab",
+    "image": "images/recipes/chomagerie/stonecutter/cherry_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/cherry_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/cherry_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/crimson_slab",
+    "image": "images/recipes/chomagerie/stonecutter/crimson_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/crimson_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/crimson_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/dark_oak_slab",
+    "image": "images/recipes/chomagerie/stonecutter/dark_oak_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/dark_oak_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/dark_oak_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/jungle_slab",
+    "image": "images/recipes/chomagerie/stonecutter/jungle_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/jungle_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/jungle_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/mangrove_slab",
+    "image": "images/recipes/chomagerie/stonecutter/mangrove_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/mangrove_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/mangrove_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/oak_slab",
+    "image": "images/recipes/chomagerie/stonecutter/oak_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/oak_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/oak_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/pale_oak_slab",
+    "image": "images/recipes/chomagerie/stonecutter/pale_oak_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/pale_oak_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/pale_oak_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/poplar_slab",
+    "image": "images/recipes/chomagerie/stonecutter/poplar_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/poplar_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/poplar_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/spruce_slab",
+    "image": "images/recipes/chomagerie/stonecutter/spruce_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/spruce_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/spruce_stairs.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/warped_slab",
+    "image": "images/recipes/chomagerie/stonecutter/warped_slab.png"
+  },
+  {
+    "id": "chomagerie:stonecutter/warped_stairs",
+    "image": "images/recipes/chomagerie/stonecutter/warped_stairs.png"
+  },
+  {
+    "id": "chomagerie:utility/bone_block",
+    "image": "images/recipes/chomagerie/utility/bone_block.png"
+  },
+  {
+    "id": "chomagerie:utility/bone_blocks",
+    "image": "images/recipes/chomagerie/utility/bone_blocks.png"
+  },
+  {
+    "id": "chomagerie:utility/bucket_9",
+    "image": "images/recipes/chomagerie/utility/bucket_9.png"
+  },
+  {
+    "id": "chomagerie:utility/calcite",
+    "image": "images/recipes/chomagerie/utility/calcite.png"
+  },
+  {
+    "id": "chomagerie:utility/chest_logs",
+    "image": "images/recipes/chomagerie/utility/chest_logs.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/chiseled_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/chiseled_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/chiseled_copper_3",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/chiseled_copper_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/exposed_chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/exposed_chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/exposed_chiseled_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/exposed_chiseled_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/chiseled_copper/weathered_chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/chiseled_copper/weathered_chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/copper_bars_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/copper_bars_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/copper_bars_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/copper_bars_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/exposed_copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/exposed_copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/exposed_copper_bars_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/exposed_copper_bars_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bars/weathered_copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bars/weathered_copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/copper_block_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/copper_block_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/copper_block_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/copper_block_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/copper_block_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/copper_block_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/exposed_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/exposed_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/exposed_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/exposed_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_block/weathered_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_block/weathered_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/copper_bulb_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/copper_bulb_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/copper_bulb_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/copper_bulb_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/exposed_copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/exposed_copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/exposed_copper_bulb_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/exposed_copper_bulb_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_bulb/weathered_copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_bulb/weathered_copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/copper_chain_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/copper_chain_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/copper_chain_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/copper_chain_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/exposed_copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/exposed_copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/exposed_copper_chain_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/exposed_copper_chain_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chain/weathered_copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chain/weathered_copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/copper_chest_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/copper_chest_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/copper_chest_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/copper_chest_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/exposed_copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/exposed_copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/exposed_copper_chest_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/exposed_copper_chest_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_chest/weathered_copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_chest/weathered_copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/copper_door_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/copper_door_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/copper_door_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/copper_door_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/copper_door_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/exposed_copper_door_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/exposed_copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/exposed_copper_door_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/exposed_copper_door_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_door/weathered_copper_door_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_door/weathered_copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/copper_golem_statue_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/copper_golem_statue_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/copper_golem_statue_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/copper_golem_statue_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/exposed_copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/exposed_copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/exposed_copper_golem_statue_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/exposed_copper_golem_statue_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_golem_statue/weathered_copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_golem_statue/weathered_copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/copper_grate_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/copper_grate_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/copper_grate_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/copper_grate_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/exposed_copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/exposed_copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/exposed_copper_grate_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/exposed_copper_grate_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_grate/weathered_copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_grate/weathered_copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/copper_lantern_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/copper_lantern_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/copper_lantern_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/copper_lantern_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/exposed_copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/exposed_copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/exposed_copper_lantern_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/exposed_copper_lantern_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_lantern/weathered_copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_lantern/weathered_copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/copper_slab_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/copper_slab_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/copper_slab_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/copper_slab_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/exposed_cut_copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/exposed_cut_copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/exposed_cut_copper_slab_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/exposed_cut_copper_slab_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_slab/weathered_cut_copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_slab/weathered_cut_copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/copper_stairs_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/copper_stairs_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/copper_stairs_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/copper_stairs_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/exposed_cut_copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/exposed_cut_copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/exposed_cut_copper_stairs_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/exposed_cut_copper_stairs_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_stairs/weathered_cut_copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_stairs/weathered_cut_copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/copper_trapdoor_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/copper_trapdoor_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/copper_trapdoor_3",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/copper_trapdoor_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/exposed_copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/exposed_copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/exposed_copper_trapdoor_2",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/exposed_copper_trapdoor_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/copper_trapdoor/weathered_copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/copper/copper_trapdoor/weathered_copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/cut_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/cut_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/cut_copper_3",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/cut_copper_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/exposed_cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/exposed_cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/exposed_cut_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/exposed_cut_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/cut_copper/weathered_cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/copper/cut_copper/weathered_cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/exposed_chiseled_copper_2",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/exposed_chiseled_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/exposed_lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/exposed_lightning_rod_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/lightning_rod_1.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/lightning_rod_2",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/lightning_rod_2.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/lightning_rod_3",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/lightning_rod_3.png"
+  },
+  {
+    "id": "chomagerie:utility/copper/lightning_rod/weathered_lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/copper/lightning_rod/weathered_lightning_rod_1.png"
+  },
+  {
+    "id": "chomagerie:utility/debug_stick",
+    "image": "images/recipes/chomagerie/utility/debug_stick.png"
+  },
+  {
+    "id": "chomagerie:utility/dispenser",
+    "image": "images/recipes/chomagerie/utility/dispenser.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_10_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_10_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_11_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_11_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_12_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_12_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_13_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_13_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_14_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_14_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_15_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_15_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_1_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_1_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_2_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_2_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_3_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_3_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_4_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_4_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_5_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_5_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_6_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_6_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_7_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_7_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_8_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_8_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light/light_9_stonecutting",
+    "image": "images/recipes/chomagerie/utility/light/light_9_stonecutting.png"
+  },
+  {
+    "id": "chomagerie:utility/light",
+    "image": "images/recipes/chomagerie/utility/light.png"
+  },
+  {
+    "id": "chomagerie:utility/quartz_block",
+    "image": "images/recipes/chomagerie/utility/quartz_block.png"
+  },
+  {
+    "id": "chomagerie:utility/red_nether_bricks",
+    "image": "images/recipes/chomagerie/utility/red_nether_bricks.png"
+  },
+  {
+    "id": "chomagerie:utility/red_sand",
+    "image": "images/recipes/chomagerie/utility/red_sand.png"
+  },
+  {
+    "id": "chomagerie:utility/undo_smooth_quartz",
+    "image": "images/recipes/chomagerie/utility/undo_smooth_quartz.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_chiseled_copper_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_exposed_chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_exposed_chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_exposed_chiseled_copper_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_exposed_chiseled_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/chiseled_copper/waxed_weathered_chiseled_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/chiseled_copper/waxed_weathered_chiseled_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/copper_bars_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/copper_bars_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/copper_bars_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/copper_bars_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/exposed_copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/exposed_copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/exposed_copper_bars_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/exposed_copper_bars_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bars/weathered_copper_bars_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bars/weathered_copper_bars_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_copper_block_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_copper_block_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_copper_block_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_copper_block_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_copper_block_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_copper_block_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_exposed_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_exposed_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_exposed_copper_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_exposed_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_block/waxed_weathered_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_block/waxed_weathered_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_copper_bulb_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_copper_bulb_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_copper_bulb_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_copper_bulb_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_exposed_copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_exposed_copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_exposed_copper_bulb_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_exposed_copper_bulb_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_bulb/waxed_weathered_copper_bulb_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_bulb/waxed_weathered_copper_bulb_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/copper_chain_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/copper_chain_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/copper_chain_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/copper_chain_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/exposed_copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/exposed_copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/exposed_copper_chain_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/exposed_copper_chain_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chain/weathered_copper_chain_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chain/weathered_copper_chain_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/copper_chest_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/copper_chest_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/copper_chest_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/copper_chest_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/exposed_copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/exposed_copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/exposed_copper_chest_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/exposed_copper_chest_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_chest/weathered_copper_chest_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_chest/weathered_copper_chest_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_copper_door_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_copper_door_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_copper_door_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_copper_door_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_copper_door_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_exposed_copper_door_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_exposed_copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_exposed_copper_door_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_exposed_copper_door_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_door/waxed_weathered_copper_door_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_door/waxed_weathered_copper_door_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/copper_golem_statue_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/copper_golem_statue_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/copper_golem_statue_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/copper_golem_statue_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/exposed_copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/exposed_copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/exposed_copper_golem_statue_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/exposed_copper_golem_statue_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_golem_statue/weathered_copper_golem_statue_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_golem_statue/weathered_copper_golem_statue_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_copper_grate_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_copper_grate_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_copper_grate_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_copper_grate_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_exposed_copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_exposed_copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_exposed_copper_grate_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_exposed_copper_grate_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_grate/waxed_weathered_copper_grate_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_grate/waxed_weathered_copper_grate_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/copper_lantern_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/copper_lantern_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/copper_lantern_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/copper_lantern_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/exposed_copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/exposed_copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/exposed_copper_lantern_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/exposed_copper_lantern_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_lantern/weathered_copper_lantern_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_lantern/weathered_copper_lantern_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_copper_slab_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_copper_slab_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_copper_slab_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_copper_slab_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_exposed_cut_copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_exposed_cut_copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_exposed_cut_copper_slab_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_exposed_cut_copper_slab_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_slab/waxed_weathered_cut_copper_slab_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_slab/waxed_weathered_cut_copper_slab_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_copper_stairs_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_copper_stairs_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_copper_stairs_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_copper_stairs_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_exposed_cut_copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_exposed_cut_copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_exposed_cut_copper_stairs_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_exposed_cut_copper_stairs_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_stairs/waxed_weathered_cut_copper_stairs_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_stairs/waxed_weathered_cut_copper_stairs_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_copper_trapdoor_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_exposed_copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_exposed_copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_exposed_copper_trapdoor_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_exposed_copper_trapdoor_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/copper_trapdoor/waxed_weathered_copper_trapdoor_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/copper_trapdoor/waxed_weathered_copper_trapdoor_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_cut_copper_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_cut_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_cut_copper_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_cut_copper_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_exposed_cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_exposed_cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_exposed_cut_copper_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_exposed_cut_copper_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/cut_copper/waxed_weathered_cut_copper_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/cut_copper/waxed_weathered_cut_copper_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_exposed_lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_exposed_lightning_rod_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_exposed_lightning_rod_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_exposed_lightning_rod_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_lightning_rod_1.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_lightning_rod_2",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_lightning_rod_2.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_lightning_rod_3",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_lightning_rod_3.png"
+  },
+  {
+    "id": "chomagerie:utility/waxed_copper/lightning_rod/waxed_weathered_lightning_rod_1",
+    "image": "images/recipes/chomagerie/utility/waxed_copper/lightning_rod/waxed_weathered_lightning_rod_1.png"
+  },
+  {
+    "id": "minecraft:acacia_trapdoor",
+    "image": "images/recipes/minecraft/acacia_trapdoor.png"
+  },
+  {
+    "id": "minecraft:bamboo_trapdoor",
+    "image": "images/recipes/minecraft/bamboo_trapdoor.png"
+  },
+  {
+    "id": "minecraft:birch_trapdoor",
+    "image": "images/recipes/minecraft/birch_trapdoor.png"
+  },
+  {
+    "id": "minecraft:black_wool",
+    "image": "images/recipes/minecraft/black_wool.png"
+  },
+  {
+    "id": "minecraft:blue_wool",
+    "image": "images/recipes/minecraft/blue_wool.png"
+  },
+  {
+    "id": "minecraft:brown_wool",
+    "image": "images/recipes/minecraft/brown_wool.png"
+  },
+  {
+    "id": "minecraft:cherry_trapdoor",
+    "image": "images/recipes/minecraft/cherry_trapdoor.png"
+  },
+  {
+    "id": "minecraft:copper_trapdoor",
+    "image": "images/recipes/minecraft/copper_trapdoor.png"
+  },
+  {
+    "id": "minecraft:crimson_trapdoor",
+    "image": "images/recipes/minecraft/crimson_trapdoor.png"
+  },
+  {
+    "id": "minecraft:cyan_wool",
+    "image": "images/recipes/minecraft/cyan_wool.png"
+  },
+  {
+    "id": "minecraft:dark_oak_trapdoor",
+    "image": "images/recipes/minecraft/dark_oak_trapdoor.png"
+  },
+  {
+    "id": "minecraft:gray_wool",
+    "image": "images/recipes/minecraft/gray_wool.png"
+  },
+  {
+    "id": "minecraft:green_wool",
+    "image": "images/recipes/minecraft/green_wool.png"
+  },
+  {
+    "id": "minecraft:iron_trapdoor",
+    "image": "images/recipes/minecraft/iron_trapdoor.png"
+  },
+  {
+    "id": "minecraft:jungle_trapdoor",
+    "image": "images/recipes/minecraft/jungle_trapdoor.png"
+  },
+  {
+    "id": "minecraft:light_blue_wool",
+    "image": "images/recipes/minecraft/light_blue_wool.png"
+  },
+  {
+    "id": "minecraft:light_gray_wool",
+    "image": "images/recipes/minecraft/light_gray_wool.png"
+  },
+  {
+    "id": "minecraft:lime_wool",
+    "image": "images/recipes/minecraft/lime_wool.png"
+  },
+  {
+    "id": "minecraft:lodestone",
+    "image": "images/recipes/minecraft/lodestone.png"
+  },
+  {
+    "id": "minecraft:magenta_wool",
+    "image": "images/recipes/minecraft/magenta_wool.png"
+  },
+  {
+    "id": "minecraft:mangrove_trapdoor",
+    "image": "images/recipes/minecraft/mangrove_trapdoor.png"
+  },
+  {
+    "id": "minecraft:oak_trapdoor",
+    "image": "images/recipes/minecraft/oak_trapdoor.png"
+  },
+  {
+    "id": "minecraft:orange_wool",
+    "image": "images/recipes/minecraft/orange_wool.png"
+  },
+  {
+    "id": "minecraft:pink_wool",
+    "image": "images/recipes/minecraft/pink_wool.png"
+  },
+  {
+    "id": "minecraft:poplar_trapdoor",
+    "image": "images/recipes/minecraft/poplar_trapdoor.png"
+  },
+  {
+    "id": "minecraft:purple_wool",
+    "image": "images/recipes/minecraft/purple_wool.png"
+  },
+  {
+    "id": "minecraft:quartz_block",
+    "image": "images/recipes/minecraft/quartz_block.png"
+  },
+  {
+    "id": "minecraft:red_wool",
+    "image": "images/recipes/minecraft/red_wool.png"
+  },
+  {
+    "id": "minecraft:spruce_trapdoor",
+    "image": "images/recipes/minecraft/spruce_trapdoor.png"
+  },
+  {
+    "id": "minecraft:warped_trapdoor",
+    "image": "images/recipes/minecraft/warped_trapdoor.png"
+  },
+  {
+    "id": "minecraft:yellow_wool",
+    "image": "images/recipes/minecraft/yellow_wool.png"
+  }
+]

@@ -4,6 +4,10 @@ Bienvenue sur le wiki de **Chomagerie**, le mod Fabric du serveur Chomagerie. Il
 
 > Documentation de **Chomagerie 1.6.0** pour **Minecraft 26.3**. Cette version apporte le Debug Stick de survie, les verrous persistants et leur overlay de couleur personnalisable. Mettre à jour le serveur et les clients Chomagerie ensemble ; les versions doivent correspondre.
 
+![Les trois outils de construction : miel, Debug Stick et hache](https://raw.githubusercontent.com/wiki/mal0andre/ChomagerieMOD/images/examples/locking-tools.png)
+
+Les [recettes illustrées](Recettes) présentent les icônes d’inventaire et les grilles de craft. Les guides du [verrouillage](Verrouillage-des-blocs) et de l’[overlay](Overlay-des-verrous) montrent des exemples capturés en jeu.
+
 ## Par où commencer ?
 
 | Tu veux… | Page |

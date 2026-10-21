@@ -40,7 +40,7 @@ Mettre à jour le client et le serveur avec la même version. Les clients vanill
 
 ## Configuration des outils invalide
 
-Consulter `logs/latest.log`, corriger la syntaxe JSON et les valeurs nulles ou identifiants invalides, puis redémarrer. Le fichier n'est pas automatiquement remplacé par des règles plus permissives.
+Consulter le message de `/chomagerie reload` et `logs/latest.log`, puis corriger la syntaxe JSON, le type de valeur ou le champ indiqué. Dans la version en développement, relancer `/chomagerie reload` suffit. Un rechargement refusé conserve les derniers réglages actifs et le fichier à corriger. Au démarrage, un fichier invalide désactive les outils par sécurité.
 
 ## Ouvrir une issue utile
 
